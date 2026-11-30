@@ -475,6 +475,7 @@
 - [solodit.xyz](https://solodit.xyz/)
 - [defillama.com/hacks](https://defillama.com/hacks)
 - [hacked.slowmist.io](https://hacked.slowmist.io/)
+- [H1DR4 Onchain Crime Registry](https://h1dr4.dev/onchain/registry) - Free public reference for documented on-chain incidents with source links, timelines, and transaction references. Coverage varies by case.
 - [Hacks Retro from officercia.eth](https://officercia.medium.com/retrospective-hacks-in-web3-cc83b8ee0e93)
 - [chainsec.io/defi-hacks](https://chainsec.io/defi-hacks/)
 - [defyield.xyz/rekt-database](https://defyield.xyz/rekt-database)
