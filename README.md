@@ -184,6 +184,7 @@
 - [NFT icy.tools](https://icy.tools)
 - [ENS chainstory.xyz](https://www.chainstory.xyz)
 - [Sentio Explorer](https://app.sentio.xyz/explorer)
+- [Bloopa](https://bloopa.net) - Free live bubble chart of the top 1,000 coins with token unlocks and staking comparison.
 
 **Clusterizers:**
 
