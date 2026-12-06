@@ -63,6 +63,7 @@
 - [cielo.finance](https://cielo.finance/)
 - [AI+Blockchain Tracking](https://twitter.com/betashop/status/1643529200375066626)
 - [List of Tools by Alchemy](https://www.alchemy.com/top/defi-tools)
+- [Feodo Botnet Threat Intel MCP](https://github.com/theluckystrike/feodo-botnet-threat-intel-mcp) - free zero-key MCP server querying abuse.ch Feodo Tracker botnet C2 IPs and malware indicators
 - [eigenphi.io/mev/eigentx](https://eigenphi.io/mev/eigentx)
 - [Maltego Transforms List](https://github.com/cipher387/maltego-transforms-list)
 - [glassnode.com](https://glassnode.com)
