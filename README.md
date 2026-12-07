@@ -31,6 +31,7 @@
 > Easy [Quick Start Into On-Chain Investigations](https://officercia.medium.com/awesome-on-chain-investigations-handbook-2-0-3acc7153c421)!
 
 - [De-mixing TornadoCash & RailGun](https://x.com/officer_cia/status/1742939031615221914)
+- [AutoCat](https://autocatsol.com/) - free browser desk for Solana token investigations: 3-second rug check, first-slot bundle X-ray with shared-funder grouping, sniper and dev-exit tracking, whale cluster bubble map. No wallet connect or sign-up.
 - [nansen.ai](https://nansen.ai)
 - [onchainrisk.io](https://onchainrisk.io) - multi-chain wallet analysis, risk scoring, fund flow tracing
 - [rektradar.io](https://rektradar.io/) - Ethereum scam detector with mempool monitoring, deployer-graph clustering and factory-pattern detection. Surfaces 80+ on-chain flags per contract, groups related scams by common funder, free unlimited web checks.
