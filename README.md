@@ -124,6 +124,7 @@
 - [blockscout.com](https://blockscout.com)
 - [ethtective.com](https://ethtective.com)
 - [breadcrumbs.app](https://breadcrumbs.app)
+- [usefenrir.com](https://www.usefenrir.com) - free browser-based tracer for ETH, EVM L2s, BTC, SOL and TRON with bridge links and evidence export
 - [orion.ninja](https://orion.ninja)
 - [blockhead.info](https://blockhead.info)
 - [Smart Contract Visualization](https://twitter.com/danielvf/status/1637815201243320320) & [TLDR](https://twitter.com/danielvf/status/1637806591759077378)
