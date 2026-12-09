@@ -481,6 +481,7 @@
 - [web3rekt.com](https://www.web3rekt.com/)
 - [newsletter.blockthreat.io](https://newsletter.blockthreat.io/)
 - [rekt.news](https://rekt.news/)
+- [x402.fored.id](https://x402.fored.id/) - Pay-per-call Base USDC x402 v2 & MCP toolkit (129 APIs / 253 tools, zero API keys) for EVM/Base wallet & EIP-1967 proxy source audits, ABI calldata decoding, EIP-712 validation, Solana SPL top-holder rugchecks, and DeFi liquidity/TVL checks
 
 ## II - VR & 3D
 
