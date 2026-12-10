@@ -34,6 +34,7 @@
 - [nansen.ai](https://nansen.ai)
 - [onchainrisk.io](https://onchainrisk.io) - multi-chain wallet analysis, risk scoring, fund flow tracing
 - [rektradar.io](https://rektradar.io/) - Ethereum scam detector with mempool monitoring, deployer-graph clustering and factory-pattern detection. Surfaces 80+ on-chain flags per contract, groups related scams by common funder, free unlimited web checks.
+- [curvecheck](https://memecoin-launch-production.up.railway.app) - free pump.fun (Solana) rug-risk checker: scores holder concentration, creator wallet, launch-block buyers and mint/freeze authority with plain-English reasons. Free JSON API. Heuristic, not financial advice
 - [metasleuth.io](https://metasleuth.io)
 - [rolod0x.io](https://rolod0x.io/) - private open source address book, works on any site/chain
 - [explorer.swiss-knife.xyz](https://explorer.swiss-knife.xyz/)
