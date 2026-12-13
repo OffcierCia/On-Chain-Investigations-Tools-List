@@ -494,6 +494,7 @@
 ## III - Monero
 
 - [Monero: All About the Top Privacy Coin](https://blog.chainalysis.com/reports/all-about-monero/)
+- [Monero Transaction Checker](https://xmrlist.com/tools/tx-checker) - check confirmations, fee and mempool status of an XMR transaction, and verify a payment with its tx key
 
 ## IV - Knowledge Hub
 
