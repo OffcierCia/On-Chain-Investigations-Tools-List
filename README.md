@@ -371,6 +371,7 @@
 - [tickr.ai](https://www.tickr.ai)
 - [defillama-extension](https://github.com/DefiLlama/defillama-extension)
 - [cryptoblacklist.io](https://cryptoblacklist.io/en/bitcoin-blacklist)
+- [onyxprotocol.trade](https://onyxprotocol.trade/en/tools/usdt-check)
 - [eth-onchain-price](https://github.com/brianleect/eth-onchain-price)
 - [nft-manual-mint-analysis](https://github.com/brianleect/nft-manual-mint-analysis)
 - [bitcoinwhoswho.com](https://www.bitcoinwhoswho.com)
