@@ -230,6 +230,7 @@
 - [secretnodes.com](https://secretnodes.com)
 - [bytegraph.xyz](https://bytegraph.xyz/)
 - [de.fi/scanner](https://de.fi/scanner)
+- [Lanova AlphaPulse](https://lanovacrypto.com/check/) - Free new-coin safety scanner with PASS / VETOED / NOT CHECKED verdicts
 - [metropolis.space](https://www.metropolis.space/)
 - [ApeWorX/ape: Python](https://github.com/ApeWorX/ape)
 - [Forta Contract Simil](https://github.com/Soptq/forta-contract-simil)
