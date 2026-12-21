@@ -34,6 +34,7 @@
 - [nansen.ai](https://nansen.ai)
 - [onchainrisk.io](https://onchainrisk.io) - multi-chain wallet analysis, risk scoring, fund flow tracing
 - [rektradar.io](https://rektradar.io/) - Ethereum scam detector with mempool monitoring, deployer-graph clustering and factory-pattern detection. Surfaces 80+ on-chain flags per contract, groups related scams by common funder, free unlimited web checks.
+- [U10 Aegis Solana Shield](https://pachecoluciano964-lab.github.io/u10-solana-shield/) - Free, non-custodial <1s Solana & Pump.fun token risk scanner (bot-holder %, wash-trading detection, top-10 concentration, RugCheck & live JSON/RSS toxic-pool feed; also available as a zero-spam Telegram inline bot @u10_shield_bot).
 - [metasleuth.io](https://metasleuth.io)
 - [rolod0x.io](https://rolod0x.io/) - private open source address book, works on any site/chain
 - [explorer.swiss-knife.xyz](https://explorer.swiss-knife.xyz/)
