@@ -481,6 +481,7 @@
 - [web3rekt.com](https://www.web3rekt.com/)
 - [newsletter.blockthreat.io](https://newsletter.blockthreat.io/)
 - [rekt.news](https://rekt.news/)
+- [defisafetytools.com/incidents](https://defisafetytools.com/incidents/) - open dataset of DeFi hacks & security incidents: per-incident source links, loss figures, JSON/CSV, weekly updates, Zenodo DOI ([GitHub](https://github.com/shmk586/defi-incident-tracker))
 
 ## II - VR & 3D
 
