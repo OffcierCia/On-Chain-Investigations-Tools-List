@@ -380,6 +380,7 @@
 - [poocoin.app](https://poocoin.app)
 - [browse.ai](https://browse.ai)
 - [rugdoc.io](https://rugdoc.io/emergency)
+- [lasiimov.com/check](https://lasiimov.com/check) - Memecoin rug-risk score (0-100) for any DEX token, with a free no-key API
 - [tryshadow.xyz](https://tryshadow.xyz)
 - [data.chain.link](https://data.chain.link)
 - [decompile.tools](https://decompile.tools)
