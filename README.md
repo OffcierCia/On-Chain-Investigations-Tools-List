@@ -762,6 +762,7 @@
 - [Follow lookonchain Twitter](https://mobile.twitter.com/lookonchain)
 - [Investigations by ZachXBT](https://zachxbt.mirror.xyz)
 - [Rekt.News](https://rekt.news)
+- [Mooncatcher Wire](https://www.mooncatcherwire.com) - Free live crypto news wire ranked by market impact, with search, topic pages, daily AI digest, Signals, and a keyless MCP server.
 - [Follow SamCZSun!](https://twitter.com/samczsun)
 - [Certik Alert](https://twitter.com/certikalert)
 - [EmporiumTools](https://t.me/EmporiumTools)
