@@ -34,6 +34,7 @@
 - [nansen.ai](https://nansen.ai)
 - [onchainrisk.io](https://onchainrisk.io) - multi-chain wallet analysis, risk scoring, fund flow tracing
 - [rektradar.io](https://rektradar.io/) - Ethereum scam detector with mempool monitoring, deployer-graph clustering and factory-pattern detection. Surfaces 80+ on-chain flags per contract, groups related scams by common funder, free unlimited web checks.
+- [walletsays.com/tools/check](https://walletsays.com/tools/check/) - free Solana token check: mint and freeze authority, transfer fees, launch buyers, creator and large holders, pool liquidity. No wallet connection. Risk signals, not proof of a scam.
 - [metasleuth.io](https://metasleuth.io)
 - [rolod0x.io](https://rolod0x.io/) - private open source address book, works on any site/chain
 - [explorer.swiss-knife.xyz](https://explorer.swiss-knife.xyz/)
