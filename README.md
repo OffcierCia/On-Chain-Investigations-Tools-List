@@ -60,7 +60,7 @@
 - [parsiq.net](https://www.parsiq.net)
 - [Etherscan Transforms for Maltego](https://www.maltego.com/transform-hub/etherscan/)
 - [GraphSense Maltego Transform](https://github.com/INTERPOL-Innovation-Centre/GraphSense-Maltego-transform)
-- [cielo.finance](https://cielo.finance/)
+- [Drops Bot](https://dropstab.com/products/drops-bot)
 - [AI+Blockchain Tracking](https://twitter.com/betashop/status/1643529200375066626)
 - [List of Tools by Alchemy](https://www.alchemy.com/top/defi-tools)
 - [eigenphi.io/mev/eigentx](https://eigenphi.io/mev/eigentx)
