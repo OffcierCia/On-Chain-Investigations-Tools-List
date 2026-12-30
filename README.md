@@ -170,6 +170,7 @@
 - [onceupon.gg](https://www.onceupon.gg)
 - [algoexplorer.io](https://algoexplorer.io)
 - [subscan.io](https://www.subscan.io)
+- [nanexplorer.com](https://nanexplorer.com) - Nano (XNO) block explorer: account histories, blocks, representatives
 - [metrica.co](https://www.metrica.co/)
 - [draw.io](https://draw.io)
 - [absolutelabs.io](https://absolutelabs.io)
